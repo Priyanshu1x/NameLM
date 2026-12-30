@@ -1,3 +1,4 @@
+:::writing{variant="standard" id="73192"}
 # NameLM
 
 A hands-on learning repository following **Andrej Karpathy's [Zero to Hero / makemore](https://github.com/karpathy/makemore)** series.
@@ -13,34 +14,43 @@ I'm working through the videos one by one, typing out the code myself and writin
   - Building a bigram model from character counts
   - Sampling names from the learned probability distribution
   - Evaluating the model with a loss function
+
 - [x] **Part 2 — MLP Language Model**
   - Building a neural language model with an MLP
   - Using embeddings to represent characters
   - Preparing context windows for training
   - Training the model with PyTorch
-- [ ] Part 3 — Activations & Gradients
-- [ ] Part 4 — Becoming a Backprop Ninja
-- [ ] Part 5 — Building a WaveNet
+
+- [x] **Part 3 — Activations & Gradients**
+  - Understanding forward and backward propagation
+  - Visualizing activations and gradients
+  - Understanding vanishing and exploding gradients
+  - Weight initialization and Batch Normalization
+
+- [x] **Part 5 — Building a WaveNet**
+  - Building a deeper character-level language model
+  - Understanding hierarchical context aggregation
+  - Implementing dilated causal convolutions
+  - Expanding the context window through convolutional layers
+  - Training and generating names using a WaveNet-style architecture
 
 *The checklist reflects my progress and will be updated as I work through the series.*
 
 ## Repository Structure
 
-A suggested structure for this project:
-
 ```text
-makemore/
+NameLM/
 ├── notebooks/
 │   ├── 01_bigram.ipynb
-│   └── 02_mlp.ipynb
+│   ├── 02_mlp.ipynb
+│   ├── 03_activations_gradients.ipynb
+│   └── 05_wavenet.ipynb
 ├── data/
 │   └── names.txt
 ├── README.md
 ├── requirements.txt
 └── .gitignore
 ```
-
-If your notebooks currently have different names or are in the root folder, that's fine—either keep your existing layout or rename them to match this structure.
 
 ## Getting Started
 
@@ -92,10 +102,10 @@ Open the notebooks in the `notebooks/` folder and run the cells in order.
 
 See [`requirements.txt`](requirements.txt) for the Python packages.
 
-
 ## Credits & References
 
 - **Andrej Karpathy** — [makemore repository](https://github.com/karpathy/makemore)
 - **Neural Networks: Zero to Hero** — [YouTube lecture series](https://www.youtube.com/@AndrejKarpathy)
 
 All credit for the original teaching material and explanations goes to Andrej Karpathy. This repository is for learning and experimentation.
+:::Note: I kept Part 4 out entirely rather than marking it incomplete. Also, verify the notebook filenames against your actual repository before pushing.
